@@ -1,0 +1,17 @@
+{
+  "upstream": "a44de6b2216bf6791979c4b6ac4ae106212fa1a6",
+  "seed": 20261130,
+  "model": "deepseek-flash",
+  "thinking": "disabled",
+  "temperature": 0,
+  "max_output_tokens": 512,
+  "standard": {"rounds": 1, "semantic_k": 6, "new_full_per_round": 6},
+  "iterative": {"rounds": 3, "semantic_k": 6, "new_full_per_round": 2},
+  "arag": {"max_loops": 8, "context_estimate_limit": 10000},
+  "repeat": "first two sampled per stratum; one additional run of each method",
+  "intervention": "First six main A-RAG rows in manifest order with non-EM or incomplete full-read gold coverage. Same reader, 5 full paragraphs, 1 final call. Control uses candidate IDs by best observed rank, ties first encounter. Recalled oracle prioritizes recalled gold; full oracle prioritizes all gold. Fill remaining slots in control order then local ID order; use local ID order for presentation in all arms.",
+  "currency": "CNY",
+  "stage_cap": 5,
+  "peak_cny_per_million_hit_miss_output": [0.04,2,8],
+  "offpeak_cny_per_million_hit_miss_output": [0.02,1,4]
+}

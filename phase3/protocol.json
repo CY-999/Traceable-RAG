@@ -1,0 +1,13 @@
+{
+  "upstream":"a44de6b2216bf6791979c4b6ac4ae106212fa1a6",
+  "model":"deepseek-flash","thinking":"disabled","temperature":0,"max_output_tokens":512,
+  "context_limit":10000,"loops":8,"budget_control_loops":10,
+  "stage_cny":5,"development_peak_commitment_cny":2.5,
+  "frozen":["extract","plain","check","ground"],
+  "pilot":["budget","compact","plan"],
+  "pilot_sample":"first 6/3/3 in Phase 2 manifest order by hop",
+  "selection":"Score = mean of EM and Answer F1. Among frozen arms with Support F1 within 5pp of original choose the simplest within 2pp of the highest score (original, extract, plain, check, ground). Online pilot compares original, selected frozen arm, budget, compact, plan, plus best policy with selected postprocessor if both differ from original. Keep only variants within 5pp of pilot baseline Support F1. Among variants within 3pp of best pilot score prefer no extra call, then original, compact, plan, budget; prefer original over adding a postprocessor on an exact complexity tie. No tuning on validation.",
+  "seed":310731,"fresh_counts":{"2":20,"3":10,"4":10},"repeat_per_hop":2,
+  "interval":"paired bootstrap of questions within hop strata, 10000 resamples, 95% percentile",
+  "allowed_data":"MuSiQue answerable dev only; one 20-paragraph pool per question; exclude known benchmark question IDs and surfaces, prior sampled subquestion IDs and instantiated forms; also enforce no shared components within validation."
+}

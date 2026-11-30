@@ -1,0 +1,12 @@
+{
+ "seed":510773,"fresh_counts":{"4":30,"3":30,"2":60},"repeat_per_hop":4,
+ "methods":["iterative","original","compact","plan"],"workers":8,
+ "model":"deepseek-flash","thinking":"disabled","temperature":0,"max_output_tokens":512,
+ "stage_cap_cny":8,"peak_per_million":[0.04,2,8],"offpeak_per_million":[0.02,1,4],
+ "budget_forecast":"Prior offpeak autonomous ~0.0052–0.0060 CNY/item, iterative ~0.0020. At peak 360 autonomous + 120 iterative + 24 repeats ~5.09 CNY, reserve ~2.91 for variance, unpaid offline reading.",
+ "design":"Compatibility runtime application=False, no session or postprocessing. All arms share 20-paragraph pools, CPU MiniLM, temperature and output cap. Autonomous 8 loops/10000 estimated tokens, iterative Phase 2 three semantic retrieval rounds top6/read up to two fresh per round. Rotate four methods by question index; run two repeated policies, alternating order. No automatic retry after a model failure.",
+ "sample":"Unseen answerable dev; shuffle sorted eligible IDs per hop, scarce 4-hop first. Exclude 85 prior items and entire published benchmark question IDs/surfaces, prior and within-set component IDs and instantiated subquestions. No performance selection. Repeat first four accepted per stratum.",
+ "statistics":"Primary Plan vs Original EM and Answer F1; auxiliary Compact vs Original, Plan vs Compact, Plan vs Iterative. Stratified paired bootstrap 10000 samples/95% percentile, same sampled pairs; wins/ties/losses and relative changes. Score raw with Phase 2 short() and official aliases; failed jobs score zero, all fixed IDs included. Support F1 from citations in whole output. Normalize UNKNOWN separately. Standardized cost uses peak rates and observed hit/miss. P90 linear quantile.",
+ "review":"In each stratum independently select first two IDs ordered by sha256('510773:'+qid): EM gain/loss Plan vs Original, gain/loss Plan vs Compact, Original UNKNOWN to Plan EM, both Plan/Original stable EM=1 or both EM=0. Deduplicate union. Read gold, raw answers and visible tool text; multiple labels permitted. Purposive selection; do not extrapolate annotation frequencies.",
+ "stop":"No tuning, no optional paid judge, stop at final evaluation."
+}

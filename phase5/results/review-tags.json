@@ -1,0 +1,74 @@
+{
+  "2hop__189094_612080": {
+    "tags": [
+      "Abstention / stopping",
+      "Ambiguous relation"
+    ],
+    "support": "ambiguous"
+  },
+  "2hop__342746_679190": {
+    "tags": [
+      "Missing relation"
+    ],
+    "support": "justified abstention"
+  },
+  "2hop__424294_19033": {
+    "tags": [
+      "Answer expression"
+    ],
+    "support": "supported"
+  },
+  "2hop__499577_617190": {
+    "tags": [
+      "Stable supported answer"
+    ],
+    "support": "supported"
+  },
+  "2hop__6870_16335": {
+    "tags": [
+      "Answer expression"
+    ],
+    "support": "supported"
+  },
+  "2hop__763840_144857": {
+    "tags": [
+      "Stable supported answer"
+    ],
+    "support": "supported"
+  },
+  "3hop1__680374_503371_21711": {
+    "tags": [
+      "Unsupported EM hit",
+      "Abstention / stopping"
+    ],
+    "support": "missing link"
+  },
+  "3hop2__222979_840908_40768": {
+    "tags": [
+      "Ambiguous relation",
+      "Missing relation"
+    ],
+    "support": "partial"
+  },
+  "3hop2__43892_23308_28343": {
+    "tags": [
+      "Bridge retrieval",
+      "Execution limit"
+    ],
+    "support": "no final Plan answer"
+  },
+  "3hop2__49541_121067_51068": {
+    "tags": [
+      "Candidate selection",
+      "Unsupported EM hit"
+    ],
+    "support": "missing link"
+  },
+  "4hop1__107309_457883_650651_7262": {
+    "tags": [
+      "Use of available evidence",
+      "Unsupported EM hit"
+    ],
+    "support": "missing link"
+  }
+}

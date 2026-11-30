@@ -1,0 +1,7 @@
+[
+  {"id":"arag","file":"arag.pdf","title":"A-RAG paper","source":"https://arxiv.org/abs/2602.03442v1","sha256":"b167650db7b6ba73f8f4462ce4147f7b826dfb700cca00ef8bfa226f8d02de60"},
+  {"id":"ircot","file":"ircot.pdf","title":"IRCoT paper","source":"https://arxiv.org/abs/2212.10509v1","sha256":"7de47edaf948c4dee6c57b43db368d0f10728e1c73e87d953d11b15d6f8582ee"},
+  {"id":"alce","file":"alce.pdf","title":"ALCE paper","source":"https://arxiv.org/abs/2305.14627v2","sha256":"ac8809fe3ca1d52a413f41ef97afd71c43924944d512c90477ec0c28f2ea3a4d"},
+  {"id":"rag","file":"rag.pdf","title":"RAG paper","source":"https://arxiv.org/abs/2005.11401v4","sha256":"23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233"},
+  {"id":"arag-readme","file":"arag-readme.md","title":"A-RAG upstream README","source":"https://github.com/Ayanami0730/arag/blob/a44de6b2216bf6791979c4b6ac4ae106212fa1a6/README.md","sha256":"4588c90749ca42a98e56eb003bd6ca85249102262da8b2ffcd95f2ab4ecc3c4e"}
+]

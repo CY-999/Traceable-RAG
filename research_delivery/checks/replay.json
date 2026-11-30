@@ -1,0 +1,8 @@
+{
+  "count": 92,
+  "passed": 92,
+  "model_requests": 490,
+  "tool_calls": 610,
+  "matched_saved_rows": true,
+  "external_model_requests": 0
+}

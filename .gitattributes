@@ -1,0 +1,4 @@
+* text=auto eol=lf
+phase2/vendor/LICENSE-MuSiQue -whitespace
+phase5/TABLES.md -whitespace
+phase5/figures/*.svg -whitespace

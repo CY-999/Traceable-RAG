@@ -1,0 +1,30 @@
+{
+  "tasks": 18,
+  "accepted": 17,
+  "status": {
+    "answered": 15,
+    "unknown": 3
+  },
+  "usage": {
+    "input_tokens": 255694,
+    "output_tokens": 8943,
+    "cached_input_tokens": 188032,
+    "model_requests": 71,
+    "model_responses": 71
+  },
+  "tools": {
+    "keyword_search": 31,
+    "semantic_search": 31,
+    "read_chunk": 23
+  },
+  "citations": 72,
+  "seconds": {
+    "mean": 5.2596601666666665,
+    "median": 5.3778179999999995,
+    "max": 8.847682,
+    "mean_outside_model_io": 0.09236161111111121
+  },
+  "cny": "0.21438928",
+  "phase4_ledger_peak_micro": 214428,
+  "application_requests": 71
+}

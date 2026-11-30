@@ -1,0 +1,23 @@
+{
+  "stage_cny": "3.76866024",
+  "cost_by_split": {
+    "repeat": "0.30141328",
+    "main": "3.46724696"
+  },
+  "ledger_peak_cny": 3.769638,
+  "unsettled": [],
+  "requests": 1945,
+  "models": {
+    "deepseek-flash": 1945
+  },
+  "rates": {
+    "peak": 1945
+  },
+  "errors": {
+    "generation finish_reason=length": 5
+  },
+  "component_overlap": 0,
+  "prior_questions": 85,
+  "source_rows": 2417,
+  "balance_deltas": []
+}
