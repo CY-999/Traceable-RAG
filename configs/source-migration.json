@@ -1,0 +1,367 @@
+{
+  "source_commit": "df77b4d50cdc8f94d15b52d8a5ce69514d1abd4f",
+  "files": {
+    ".env.example": {
+      "path": ".env.example",
+      "original_sha256": "1f6d695e9845a74ea35442d09dd688ab09c20f7883b448ee318ea0999771a767"
+    },
+    ".gitattributes": {
+      "path": ".gitattributes",
+      "original_sha256": "17cfd6094cc6029b6e4f278ae286102b1bcc22c0db348100c2c5fcf339deb31c",
+      "migrated_sha256": "1daeb9a62be863867ba63a37fdb239bdca6d19b41c5c8e2891e91c289fbab9cf"
+    },
+    ".gitignore": {
+      "path": ".gitignore",
+      "original_sha256": "053ddc07d96686e0fa54599f1478aad8505e9288ad9d441aff3bfecd0af30317",
+      "migrated_sha256": "e7d2fd5931375582541a3acdadacf5ffef5933d7042991dc494a9b3f1422d104"
+    },
+    "LICENSE": {
+      "path": "LICENSE",
+      "original_sha256": "7db45c4633b6dd287f0baf285c909cade8caf92ec620c11fa415a1a86161c3eb"
+    },
+    "README.md": {
+      "path": "README.md",
+      "original_sha256": "b2d6ef35ac4acb64a1d52f0693af0078bb53feef2721ec0e5677b5c41caccd16",
+      "migrated_sha256": "487f2da5a95e4b7183682ad32a3f89badc6bd55655e05ab9b235211ecf039ce1"
+    },
+    "THIRD_PARTY.md": {
+      "path": "THIRD_PARTY.md",
+      "original_sha256": "f8ceff11129757e2e3a11f282f4a8690a6a2de43528808e702c6795afa05d992",
+      "migrated_sha256": "ff73fc8d004b5f1c0d867f0a67fa5525f1c380aa772225671597c7126158cdba"
+    },
+    "docs/REPRODUCING.md": {
+      "path": "docs/reproducibility.md",
+      "original_sha256": "5aec7c3bf961cf1c94b009244153e8c79371237035a91ebb448c58920d47122b",
+      "migrated_sha256": "b3c68f1e41b4733e6c02bc993e1cf23b5ff3f9b0900d15b3c001926ba06fe8c7"
+    },
+    "environment.lock": {
+      "path": "environment.lock",
+      "original_sha256": "2687acb5d88d4a7d1788843b5c68bfebdf394258107f861e170a29b4d5dea2f7"
+    },
+    "phase2/diagnose.py": {
+      "path": "benchmarks/baselines/diagnose.py",
+      "original_sha256": "e375d9346c4f36df1cd2c01ad950eb2e6041d72761314dfe9ee341657247f50f",
+      "migrated_sha256": "38ec73f9a71e641084f582c755cd30aaf08dd5736a0d5746716e85baa2130358"
+    },
+    "phase2/prepare_dev.py": {
+      "path": "benchmarks/baselines/prepare_dev.py",
+      "original_sha256": "4f5e266601db7dbfa6d0bdb330abf617df2ad869a15254d29ffe049049c7e55a",
+      "migrated_sha256": "b77b3024ab1306e9d78bf9ab4534236aa5e006ddc7f2eaa9c9f2eecbe0218024"
+    },
+    "phase2/protocol.json": {
+      "path": "configs/baseline-protocol.json",
+      "original_sha256": "19c9cf6fbbf174a3a127ff88dc695abd1858dc2ae244e0e9c90b153f6f4fae31"
+    },
+    "phase2/run.py": {
+      "path": "src/baselines/run.py",
+      "original_sha256": "38a40366362a19d31f793faba107d799596d16277ada872c18fd6b3a2fde1695",
+      "migrated_sha256": "ed33071e4110606346f2c8085958291fce8bfd098eba6f50db4bb3b85c1b32f2"
+    },
+    "phase2/transport.py": {
+      "path": "src/baselines/transport.py",
+      "original_sha256": "66b12712ff4350b59df165f5408327e047878bd146f2b3dc468ed0de2a35ee11",
+      "migrated_sha256": "bf11980c02e76d6cbd842d4df706eafeabd43cff84564daf6a71bcf790318e9a"
+    },
+    "phase2/vendor/LICENSE-MuSiQue": {
+      "path": "benchmarks/vendor/LICENSE-MuSiQue",
+      "original_sha256": "cce5d01fa4a83b794271bd2c28cffdf99afd43c803e6ddefddae39b591ea7448"
+    },
+    "phase2/vendor/metrics/answer.py": {
+      "path": "benchmarks/vendor/metrics/answer.py",
+      "original_sha256": "10368f619b4d5ef5d83748c05a96c0afd332a14ab5c010740c98d58dfaefe974"
+    },
+    "phase2/vendor/metrics/metric.py": {
+      "path": "benchmarks/vendor/metrics/metric.py",
+      "original_sha256": "c858d1bfda2f0b005065e87a402cd2f82154eb7eed5916845ae130759cc3a299"
+    },
+    "phase2/vendor/metrics/support.py": {
+      "path": "benchmarks/vendor/metrics/support.py",
+      "original_sha256": "ac16c0daf458a6a4d6db97682c2340fe5b5936a947bf32c04dc3bf16406077c6"
+    },
+    "phase3/evaluate.py": {
+      "path": "benchmarks/strategies/evaluate.py",
+      "original_sha256": "c324adc22a5dc91d507071bb3f239f15f4f98da35dd38b265c8075059df4593d",
+      "migrated_sha256": "0fa76c40ffee6e44e2ab416d3eaf56913c7d1f0dd98b6429c0e5886acbc6f466"
+    },
+    "phase3/experiment.py": {
+      "path": "benchmarks/strategies/experiment.py",
+      "original_sha256": "b29997e7d0c80837a0107cec8ef5cdc19dc9e8b5fb0c44e53a3eb3fd4e7a3caa",
+      "migrated_sha256": "7bceeb73466a33f43c5112b2d338decf318a69ede211825b4fb3e5ffe67e8c7c"
+    },
+    "phase3/freeze.json": {
+      "path": "configs/strategy-freeze.json",
+      "original_sha256": "556d831ad28d9b8becca0625518c85d46a794fe76646bdad9cd862b6725189e5"
+    },
+    "phase3/protocol.json": {
+      "path": "configs/strategy-protocol.json",
+      "original_sha256": "eb2fc3e2f80f9122855088b84d74ae93a57eae003f9e04a476c65ae452138361"
+    },
+    "phase3/runtime.py": {
+      "path": "src/strategies/runtime.py",
+      "original_sha256": "decccfbc0e7769d3e05027a231524432d1a4326489c464ab215d2cab709850a5",
+      "migrated_sha256": "c31c85eb0abf82f64a25506e2f238d7f73f9fcbf8ed7f2bac1bc03f56e752635"
+    },
+    "phase3/sample.py": {
+      "path": "benchmarks/strategies/sample.py",
+      "original_sha256": "76d4993db2efbe6a45dc08f6592e3d4afbee15c31bafaf9a1255a8528718abc8",
+      "migrated_sha256": "4cb8d043799e3180d3d529d1b9b371a5c233c6e9986c614c74ed41c8301a0751"
+    },
+    "phase4/__init__.py": {
+      "path": "src/runtime/__init__.py",
+      "original_sha256": "b4414ae2c17473924cc796393aeb7bc3ecef5963b97524290d9ca9a1e696dabe"
+    },
+    "phase4/api.py": {
+      "path": "app/api.py",
+      "original_sha256": "a8e43db293efe2c86a8c59efdb28d9e84ca30532d3f76a3e645e82c5ab50e073",
+      "migrated_sha256": "359b0daf2630aeae1723adf05e2924b6d55968a3fe5d6a70cd98f5d77b763df4"
+    },
+    "phase4/audit.py": {
+      "path": "benchmarks/application/audit.py",
+      "original_sha256": "dae8a7648c41bfd7261e464cfeb31826bb598f3456463366117b298bc940afe7",
+      "migrated_sha256": "7e9da670aa700ef14378c54ea1464a924d2c7ba4af657264579cf051319e314c"
+    },
+    "phase4/corpus/manifest.json": {
+      "path": "configs/corpus-manifest.json",
+      "original_sha256": "b0ec7e54fca6e5a27078eae828fa9d2947481874b3e27eed5836a17eee857cf4"
+    },
+    "phase4/evidence.py": {
+      "path": "src/runtime/evidence.py",
+      "original_sha256": "0b39bdbb7648bfa7c2d8d12d24bb504a33395a2545855e2156006156aa8d3c54",
+      "migrated_sha256": "9c38787ab88b558739fb5362049063148de2bfca5446d9b77ae829ac0da9f555"
+    },
+    "phase4/knowledge.py": {
+      "path": "src/runtime/knowledge.py",
+      "original_sha256": "ad93240f4f71c15e65b154c2223379f3ab93b9368d384f816356c8f69ca743c1",
+      "migrated_sha256": "52f25b01d975fa15751e71942bb51f99a7135ae27ddb9a4dfddc42ecad668b28"
+    },
+    "phase4/model.py": {
+      "path": "src/runtime/model.py",
+      "original_sha256": "496612621c72293e9528e80c6e6dd2d9e26952d89779366e5ea88790efa53196",
+      "migrated_sha256": "0323ecd9018db1d01d1bc9045951eb5fd9bffd1f36a945a46f16cc74653f7184"
+    },
+    "phase4/replay.py": {
+      "path": "benchmarks/application/replay.py",
+      "original_sha256": "3a345e2b820e33894a157b9a53c6506be23ca0cd7bed5be41f0097ccf5e6473f",
+      "migrated_sha256": "2c61d690db0460188312a6635cffb93887c7dc30385126224509a6592b427d25"
+    },
+    "phase4/restart_check.py": {
+      "path": "benchmarks/application/restart_check.py",
+      "original_sha256": "4d0aa75535b6fa101a31298d3140814531cd983ee4b9e4436c9b36d8a26855ea",
+      "migrated_sha256": "e32cd11bedfa69f16abf1eedbe44238b85626eadf1c82ca4848991b349027dc2"
+    },
+    "phase4/results/audit.json": {
+      "path": "results/application/audit.json",
+      "original_sha256": "02666196ca66fb02a57c83287ae2039cce729b02b8ed39fc10568bda181846f8"
+    },
+    "phase4/results/task-freeze.sha256": {
+      "path": "results/application/task-freeze.sha256",
+      "original_sha256": "4e2f47cee50af49fd0b6177231c286588dbdacf7ac8bc68a1c319e8e490b14da"
+    },
+    "phase4/runtime.py": {
+      "path": "src/runtime/runtime.py",
+      "original_sha256": "a2860f1a78db7d5ba58e5b856abb6a21b92f8c82c7d51d87e673273436b15284",
+      "migrated_sha256": "ccac9ab79697fe9ed20c9f9f4ede619d15ce1c53f50c552b166e1465789d6241"
+    },
+    "phase4/seed.py": {
+      "path": "benchmarks/application/seed.py",
+      "original_sha256": "1eddc14469cdcc568551eeb120025332dbe68c80f8454cb261c2bb3a3da170e7",
+      "migrated_sha256": "5b4073890083278624058cb03a3f328c16703def481d97339e4dbf60fa7c5b04"
+    },
+    "phase4/service.py": {
+      "path": "src/runtime/service.py",
+      "original_sha256": "568dd60ea0ef06733ca9accf87d40b241c7e0bb8d84f7fba87204a9d13f30ced",
+      "migrated_sha256": "a1eefcac098c4115210a2da3554b2d59a78e5b8ee33c1c7b972186ea7b4da8d6"
+    },
+    "phase4/shared.py": {
+      "path": "src/runtime/shared.py",
+      "original_sha256": "874366a18e15a7cd084daf41a25cd68bcf8e54b86ed83799abd98fe2fcbaf864",
+      "migrated_sha256": "f455a763bb30b2e2e36884ecac82fff65e73638c3416fa21e8fa68449fc81a73"
+    },
+    "phase4/storage.py": {
+      "path": "src/runtime/storage.py",
+      "original_sha256": "3b278a487f362e8563966d6ae8409acd4768f7d065b720b5bddd366f718f27f5"
+    },
+    "phase4/tasks.json": {
+      "path": "configs/application-tasks.json",
+      "original_sha256": "69e181b2466a498b760a07ababf032c1361d6c3bbf0b5de182b1fd5934b093d5"
+    },
+    "phase4/tests/test_system.py": {
+      "path": "tests/test_system.py",
+      "original_sha256": "0ee344a6ca33aec4c4021ec9610959504687c5f4830e984c98f8048c9763f36f",
+      "migrated_sha256": "800dc7d8ae75404f4c285fd9708070112c46a8b024e2ec2bd1c065026781fb6f"
+    },
+    "phase4/validate.py": {
+      "path": "benchmarks/application/validate.py",
+      "original_sha256": "aba4ceefa7508e97e428dc8b928b97a8afe69612d6073872f36cced55a5cf2aa",
+      "migrated_sha256": "77d401b9cae83e74e6114e1af0fd0425a90acd73fed404108ec58d1337597e1a"
+    },
+    "phase5/TABLES.md": {
+      "path": "docs/statistical-tables.md",
+      "original_sha256": "cc8f18b65611385c69b7501ee006568c8caf2ea72c020d1676573c4c1eb81b9f",
+      "migrated_sha256": "5d81b18bae20d506fded37f4d2e6816bc8a41e0459de9d5136b572689bdf1b7b"
+    },
+    "phase5/audit.py": {
+      "path": "benchmarks/evaluation/audit.py",
+      "original_sha256": "9724d37c9fed8e7d304e2f7678938105d859cddbb3627c9ac9fba3d19f1f95b9",
+      "migrated_sha256": "44492e56a5db63337cc1fca93c6c4a41d81de37124bee89010a421d669067e88"
+    },
+    "phase5/common.py": {
+      "path": "benchmarks/evaluation/common.py",
+      "original_sha256": "2336b97f4b8eee9fb2d5c58140cb3f7ae26b13b94a60550f97b26d420b30de72",
+      "migrated_sha256": "4d7a4a630d49057593bb5daef717c8a8f6663120cecac5959383b78546064f18"
+    },
+    "phase5/data/selection.json": {
+      "path": "configs/benchmark-selection.json",
+      "original_sha256": "ccc6fd76744ef97ca01a216b107632fcb1c9ffd4e0ce1a035e4e60a274f49a62"
+    },
+    "phase5/figures.py": {
+      "path": "benchmarks/evaluation/figures.py",
+      "original_sha256": "ea7150115bfcef603f009423fd33622fc94183e5af6ac74389139af2a1dd316a",
+      "migrated_sha256": "ecb62dca745201a5a7b6e384f5ced48f2323c6d4f44fea4a8cad5322a805799c"
+    },
+    "phase5/figures/ablation.svg": {
+      "path": "figures/ablation.svg",
+      "original_sha256": "f70c293bc6821276e9c99f4bd530f7ac222064030fd6467c0315665d62f117e6"
+    },
+    "phase5/figures/attribution.svg": {
+      "path": "figures/attribution.svg",
+      "original_sha256": "98de79233ea2539121d5ffc93b57a6aa834ef97a613e3dbd6ddaea7a94fb87b3"
+    },
+    "phase5/figures/cost.svg": {
+      "path": "figures/cost.svg",
+      "original_sha256": "7214acd5249bf96d984569d4cc6d899f304d3b5e3c53415036f8b619c6b3a8e6"
+    },
+    "phase5/figures/hops.svg": {
+      "path": "figures/hops.svg",
+      "original_sha256": "b4b1bdfa07845e75130b769c8e32d044a66501c490f7ca267d06bba3ffa68868"
+    },
+    "phase5/figures/overall.svg": {
+      "path": "figures/overall.svg",
+      "original_sha256": "d3b8c703e071cdc2d69e4a612c7572d013d165aa9db1dc5d06944ba5edba1a49"
+    },
+    "phase5/final-metrics.json": {
+      "path": "results/benchmark/final-metrics.json",
+      "original_sha256": "eeb6a53d61c3c6fe946bdd58c2b881894b10706767d9535bef8b22157e2559b3"
+    },
+    "phase5/finalize.py": {
+      "path": "benchmarks/evaluation/finalize.py",
+      "original_sha256": "48a878f4a61c32e93f9e6c3da4220096594dd68d165c9318902af28007ea223b",
+      "migrated_sha256": "44c25d52f3d200dc49cac0e4e9467cc3f13e1f71bdfdc67739a90a9648d8676d"
+    },
+    "phase5/freeze.json": {
+      "path": "configs/benchmark-freeze.json",
+      "original_sha256": "12583ed43b1fd93f92764fecdf432f4d0a7ffb12e18960ed79738c99222d7f72"
+    },
+    "phase5/freeze.py": {
+      "path": "benchmarks/evaluation/freeze.py",
+      "original_sha256": "170d4b29615151ff01d2026d5c9e09a63bf66cde7dd04de335e8e65f8a76d27d",
+      "migrated_sha256": "0b76178f4dddd7cd356840572194451a94ab25178706095d90e241b690d3b905"
+    },
+    "phase5/packets.py": {
+      "path": "benchmarks/evaluation/packets.py",
+      "original_sha256": "b43f2df4232828b8cb53bc4a4ba914f125cd81b12e0248eca8b417b33844000c",
+      "migrated_sha256": "1ed50407540900ace4b3f3606854a51c3ae10cca57446b044fb4ee641880b7ee"
+    },
+    "phase5/protocol.json": {
+      "path": "configs/benchmark-protocol.json",
+      "original_sha256": "dd4dd060bd181f4ab8b8de8fbef9303ff94d8509e29dba1d08e89a5c5b397257"
+    },
+    "phase5/results/audit.json": {
+      "path": "results/benchmark/audit.json",
+      "original_sha256": "b362c7cf5d8768d1ebab9f381a6c67cfcd4410770b8730f7d31234b701b9bba6"
+    },
+    "phase5/results/review-tags.json": {
+      "path": "results/benchmark/review-tags.json",
+      "original_sha256": "0ede3de9ea1e5c2e9898e7eb2bba496b208d5920064465542b2250f3b0420534"
+    },
+    "phase5/results/scored-items.json": {
+      "path": "results/benchmark/scored-items.json",
+      "original_sha256": "c552ca9c81036c86de403aacd549a5d310bed5a721a50c6bb378fab4ae21e612"
+    },
+    "phase5/results/summary.json": {
+      "path": "results/benchmark/summary.json",
+      "original_sha256": "c283ac0e67e30ae478fc1ea9160c77641e21a99189d7478629b0bc2baab2f4a6"
+    },
+    "phase5/run.py": {
+      "path": "benchmarks/evaluation/run.py",
+      "original_sha256": "544058391f524a5e55c2c2a8d9f2eda7512b5c5fdba0eaa16f50c15ac5a38392",
+      "migrated_sha256": "5df9acdbb9630a487b83b45a335217c465758267008af112491f8163239ca0ac"
+    },
+    "phase5/sample.py": {
+      "path": "benchmarks/evaluation/sample.py",
+      "original_sha256": "7433f293ec8d5ad5124fabc710eb68e8b5340df9dbff99726ae519d9cdfab80f",
+      "migrated_sha256": "2f46e88cc21047ef02e4aad0d0a19b0099e06f79042e37042e4851db48fbe0f9"
+    },
+    "phase5/score.py": {
+      "path": "benchmarks/evaluation/score.py",
+      "original_sha256": "ed312613e4c552b3ed31138743c3b3712c4bb22651bdd164b20f1b9d6f502cf3",
+      "migrated_sha256": "daba05e1640077531a1affa336a3eed983928061c4d5cc567172ea878b42bcb2"
+    },
+    "phase5/tables.py": {
+      "path": "benchmarks/evaluation/tables.py",
+      "original_sha256": "a3e062152ba2b9ffc7671d08adf29ca669f38473e17a7de9ac8dc1dd0e8b8448",
+      "migrated_sha256": "9481847c4815b9d500360700ab2498b4a7a132534be17aee596b934fb1792b6e"
+    },
+    "phase5/verify_public.py": {
+      "path": "benchmarks/evaluation/verify_public.py",
+      "original_sha256": "3b2796828ea28b82b390d33a14ae7a657626e8357310e1a25cc737760be35c2e",
+      "migrated_sha256": "40e4e8bbb3fafa021753c1cc7b913ed82cbab4e99ec077dfc8d53527f820e17b"
+    },
+    "requirements.lock": {
+      "path": "requirements.lock",
+      "original_sha256": "2560e3c6d12f0534b097d4e8e89e1cdba14dc4933c6151eb150698ae5af4a47c"
+    },
+    "research_delivery/app.py": {
+      "path": "app/main.py",
+      "original_sha256": "08211c95b150fae3a606ac6dbfe9d377769ef4859c14a083352f110f9ba7ce85",
+      "migrated_sha256": "e2f1f2492207b2031035c98ec6c62d1288a30d44ca5d3a13cfdc7ddf0489b687"
+    },
+    "research_delivery/checks/openapi.json": {
+      "path": "docs/openapi.json",
+      "original_sha256": "d31b7e7c5d07efd5c610027fe7875fa052d002422e83a42c02d570aefa0f6c4e",
+      "migrated_sha256": "e58ded245b9e36b1cf99906109c3a8130a48ccd47694820cd6842c5dbd2c8625"
+    },
+    "research_delivery/checks/replay.json": {
+      "path": "results/application/historical-replay.json",
+      "original_sha256": "8f74547c40811dfa69de7b54dd42251af1f2ecc0883f0c03c8333b3443dcea4f"
+    },
+    "research_delivery/docs/experiments.md": {
+      "path": "docs/experiments.md",
+      "original_sha256": "56ad276465e0e2dcec79232c3a377347951c7146b2dd702ea8ac88b94108c260",
+      "migrated_sha256": "c4a11ee6f97c0d5696975ebab76f1162a7016ca19b13ea7ceec70ad10377e746"
+    },
+    "research_delivery/docs/system.md": {
+      "path": "docs/architecture.md",
+      "original_sha256": "805ff8aa1f3ba0c4458fa2e103ffc1d980e5731234601cebeaa62ee5b64dbe36",
+      "migrated_sha256": "0b0f5d32dc90ca330f84f48db34391a64e79deb76d48b55e9efb04e7cc11931c"
+    },
+    "research_delivery/release.json": {
+      "path": "configs/application-profile.json",
+      "original_sha256": "b93ab3608af7bc549d00149814318b1d0d073c0488a711bb84ce49c95597775c",
+      "migrated_sha256": "066dd702716c9c63738050b51b4007927a515392cc51174981207de08bfc7100"
+    },
+    "scripts/bootstrap.py": {
+      "path": "scripts/bootstrap.py",
+      "original_sha256": "0566a049817d6b3151036dda5783f01f9d29406507aecb3548ca2494ee9a9a34",
+      "migrated_sha256": "518a13eb9fa404631d3a4460d6306431e1670395a42cea47ffa40cfc7a69a992"
+    },
+    "scripts/prepare.py": {
+      "path": "scripts/prepare.py",
+      "original_sha256": "d5b2f0a94774b517bab1e4694cdb21ed55f50375c54ead71724dd3c6b5a60b62"
+    },
+    "scripts/provider.py": {
+      "path": "scripts/provider.py",
+      "original_sha256": "e68caf2a1819c25a8baea42f6ddff4958b409c9a03ab40ffb1e66674295fe279",
+      "migrated_sha256": "e75bdbd49d0f407e030298c875fc4df43d38b6cb7dcb2fc2cacea6969d2b5431"
+    }
+  },
+  "extracted_from": {
+    "src/strategies/parsing.py": "phase2/diagnose.py",
+    "benchmarks/evaluation/statistics.py": "phase5/score.py"
+  },
+  "added_source_sha256": {
+    "src/provenance.py": "5839f9b78ce72cade089c9da5e1422599e2b9e1ad2e1283abaa2025fa44ee830",
+    "src/strategies/parsing.py": "dc258f40ec203f42eace2b44192ac02efa622999a53311ccd1d2a72a3c1cdfe9",
+    "benchmarks/evaluation/statistics.py": "8735f8cb4afc181b125d56707075d4af672e8ce1a6efa34326f886c2c2bbd92c"
+  }
+}

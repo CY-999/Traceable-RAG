@@ -15,7 +15,7 @@ BASE = "https://api.deepseek.com"
 MODEL = "deepseek-flash"
 MAX_OUTPUT = 512
 STAGE_LIMIT = 5_000_000
-LEDGER = Path("results/budget.jsonl")
+LEDGER = Path(".runtime/budget.jsonl")
 BJ = ZoneInfo("Asia/Shanghai")
 
 
@@ -33,6 +33,7 @@ def credential():
 
 
 def append(path, row):
+    path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("a") as out:
         out.write(json.dumps(row, ensure_ascii=False) + "\n")
         out.flush()

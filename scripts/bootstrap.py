@@ -4,7 +4,10 @@ import hashlib
 from pathlib import Path
 import subprocess
 
-from prepare import ENCODER, FILES, MODEL, fetch
+if __package__:
+    from .prepare import ENCODER, FILES, MODEL, fetch
+else:
+    from prepare import ENCODER, FILES, MODEL, fetch
 
 ROOT = Path(__file__).resolve().parents[1]
 UPSTREAM = ROOT / "upstream/arag"
@@ -44,8 +47,8 @@ def main():
     verify(tokenizer, "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d")
     if args.corpus:
         import json
-        corpus = ROOT / "phase4/corpus"
-        for row in json.loads((corpus / "manifest.json").read_text()):
+        corpus = ROOT / "data/corpus"
+        for row in json.loads((ROOT / "configs/corpus-manifest.json").read_text()):
             url = row["source"].replace("arxiv.org/abs/", "arxiv.org/pdf/").replace(
                 "github.com/Ayanami0730/arag/blob/", "raw.githubusercontent.com/Ayanami0730/arag/")
             path = corpus / row["file"]
